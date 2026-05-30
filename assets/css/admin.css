@@ -1,0 +1,23 @@
+/* ================================================================
+   Admin Panel - Ek Stiller
+   ================================================================ */
+body.admin-body { background: #f1f5f9; font-family: 'Inter', sans-serif; }
+.admin-sidebar { background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%); }
+.admin-sidebar .nav-link { border-left: 3px solid transparent; }
+.admin-sidebar .nav-link.active,
+.admin-sidebar .nav-link:hover { border-left-color: #3b82f6; }
+
+/* Stat kart renk varyantları */
+.stat-card.blue  { border-left-color: #3b82f6; }
+.stat-card.green { border-left-color: #10b981; }
+.stat-card.amber { border-left-color: #f59e0b; }
+.stat-card.red   { border-left-color: #ef4444; }
+.stat-card.purple{ border-left-color: #8b5cf6; }
+
+/* Tablo satır aksiyon ikonları */
+.table .actions a { margin-right: 4px; }
+.table .actions .btn-sm { padding: .2rem .5rem; font-size: .78rem; }
+
+/* Bildirim satırı aciliyet rengi */
+tr.acil-satir { background: #fef2f2 !important; }
+tr.yuksek-satir { background: #fff7ed !important; }
